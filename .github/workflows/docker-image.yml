@@ -19,7 +19,7 @@ jobs:
         username: ${{ secrets.DOCKERHUB_USERNAME }}
         password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-    - name: Build and push
-      run: |
-        docker build . --file Dockerfile --tag ${{ secrets.DOCKERHUB_USERNAME }}/my-image:v1
-        docker push ${{ secrets.DOCKERHUB_USERNAME }}/my-image:v1      
+- name: Build and push
+  run: |
+    docker build . --file Dockerfile --tag ${{ secrets.DOCKERHUB_USERNAME }}/dockerdemo:latest
+    docker push ${{ secrets.DOCKERHUB_USERNAME }}/dockerdemo:latest
